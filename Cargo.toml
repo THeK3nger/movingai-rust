@@ -16,11 +16,11 @@ edition = "2024"
 maintenance = { status = "passively-maintained" }
 
 [dependencies]
-arrayvec = "0.7.8"
-serde = { version = "1.0.229", optional = true, features = ["derive"] }
+arrayvec = "0.7.9"
+serde = { version = "1.0.230", optional = true, features = ["derive"] }
 
 [dev-dependencies]
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 criterion = "0.8.2"
 
 [[bench]]
